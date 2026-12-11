@@ -16,15 +16,15 @@ export default function About({ locale = "zh" }: { locale?: Locale }) {
         <h2>Experience & education</h2>
         <section className="resume-item">
           <p className="resume-date">Mar 2022</p>
-          <div><h3>Software Engineer</h3><p className="resume-place">MSFT STCA · Suzhou, China</p><p>Developing applications with .NET, React and JavaScript. Building GPT chat interfaces with function calls.</p></div>
+          <div><h3>Software Engineer</h3><p className="resume-place">MSFT STCA · Suzhou, China</p><p>Build agents, and regression detection platforms.</p></div>
         </section>
         <section className="resume-item">
           <p className="resume-date">Sep 2019 — Mar 2022</p>
-          <div><h3>Master's in Computer Science</h3><p className="resume-place">NWPU · Xi'an, China</p><p>Computer vision and machine learning for medical X-ray images, CT and MRI. Developed an X-ray image stitching system.</p></div>
+          <div><h3>Master's in Computer Science</h3><p className="resume-place">NWPU · Xi'an, China</p><p>Computer vision and machine learning.</p></div>
         </section>
         <section className="resume-item">
           <p className="resume-date">Sep 2015 — Jul 2019</p>
-          <div><h3>Bachelor of Engineering</h3><p className="resume-place">NWPU · Xi'an, China</p><p>ICPC Asia Regional medals, earned together with my teammates.</p></div>
+          <div><h3>Bachelor of Engineering</h3><p className="resume-place">NWPU · Xi'an, China</p></div>
         </section>
       </article>
     </Body>
